@@ -1,0 +1,121 @@
+question,intent
+"Is it too hot to go outside?",weather
+"What is the current temperature?",weather
+"How is the weather today?",weather
+"Should I postpone my departure because of the heat?",weather
+"Is there a heat warning?",weather
+"What is the wind speed?",weather
+"Is a sandstorm expected?",weather
+"Will the temperature decrease tonight?",weather
+"Are weather conditions safe for an expedition?",weather
+"What is the humidity level?",weather
+"Is a storm approaching the camp?",weather
+"What is the weather forecast for tomorrow?",weather
+"Can I start my desert journey today?",weather
+"Are environmental conditions dangerous?",weather
+"Should I check the weather before leaving?",weather
+"How much water should I prepare?",hydration
+"How much water do I have left?",hydration
+"Where is the water reserve?",hydration
+"Is my water supply sufficient?",hydration
+"Do I need to refill my water bottles?",hydration
+"How can I monitor my water consumption?",hydration
+"Is there enough drinking water in the camp?",hydration
+"Where can I find emergency water?",hydration
+"How much water is available for the expedition?",hydration
+"Should I check my water supplies?",hydration
+"How can I track water consumption?",hydration
+"Is the water storage full?",hydration
+"Do I have enough water for four days?",hydration
+"Where is the water container?",hydration
+"Is my water reserve running low?",hydration
+"Did I check my backpack?",equipment
+"Is my emergency kit ready?",equipment
+"Is my radio working?",equipment
+"Where is my GPS device?",equipment
+"Did I pack my first aid kit?",equipment
+"Is my solar panel working?",equipment
+"Is the satellite phone available?",equipment
+"Do I have the necessary exploration equipment?",equipment
+"Is my camera ready?",equipment
+"Are my communication devices operational?",equipment
+"Did I check the robot assistant?",equipment
+"Is my protective clothing ready?",equipment
+"Where is my navigation equipment?",equipment
+"Is my medical equipment available?",equipment
+"Are all my tools working correctly?",equipment
+"What should I check before departure?",checklist
+"Is my departure checklist complete?",checklist
+"Did I prepare everything for the expedition?",checklist
+"Have I checked all safety equipment?",checklist
+"Did I pack enough food?",checklist
+"Is my backpack ready for the journey?",checklist
+"Have I checked my communication devices?",checklist
+"Did I verify the battery levels?",checklist
+"Is everything ready for tomorrow's expedition?",checklist
+"Have I completed the camp inspection?",checklist
+"Did I check the emergency supplies?",checklist
+"Are all departure tasks completed?",checklist
+"Have I checked the water reserves?",checklist
+"Did I inspect the solar equipment?",checklist
+"What tasks remain before leaving the camp?",checklist
+"Has a snake been detected?",snake_alert
+"Is there a snake near the camp?",snake_alert
+"Did the robot detect an animal?",snake_alert
+"Is there an animal alert?",snake_alert
+"Where was the snake detected?",snake_alert
+"Has the security sensor detected movement?",snake_alert
+"Is there a dangerous animal nearby?",snake_alert
+"Did the camp security system send an alert?",snake_alert
+"Is the snake detection system active?",snake_alert
+"Was an animal detected near the tent?",snake_alert
+"Are there any wildlife alerts?",snake_alert
+"Did the perimeter robot detect something?",snake_alert
+"Is there a security warning near the camp?",snake_alert
+"Has the animal sensor been activated?",snake_alert
+"What triggered the wildlife alert?",snake_alert
+"Is my battery charged?",battery
+"What is the current battery level?",battery
+"How much energy remains?",battery
+"Is the solar battery charging?",battery
+"Does my phone need charging?",battery
+"Are the batteries fully charged?",battery
+"How much power is available in the camp?",battery
+"Is the robot battery running low?",battery
+"Can I recharge my communication devices?",battery
+"What is the solar energy production?",battery
+"Is the energy system working correctly?",battery
+"How much battery power is left?",battery
+"Is the charging system operational?",battery
+"Should I save battery power?",battery
+"Are my devices connected to the charger?",battery
+"How can I contact the base?",communication
+"Is the radio connection available?",communication
+"Can I send a message to the control center?",communication
+"Is the satellite phone connected?",communication
+"Why is the communication system offline?",communication
+"Can the base receive my location?",communication
+"Is there a network connection?",communication
+"How do I contact the emergency team?",communication
+"Can I communicate with the robot?",communication
+"Is the radio signal strong enough?",communication
+"How can I report my current position?",communication
+"Is satellite communication working?",communication
+"Can I send an emergency message?",communication
+"Where can I find the communication settings?",communication
+"Is the control center reachable?",communication
+"I need emergency assistance.",emergency
+"I have a medical emergency.",emergency
+"How can I activate the emergency procedure?",emergency
+"I need to return to the base immediately.",emergency
+"Can the robot help me return to camp?",emergency
+"I am unable to continue the expedition.",emergency
+"How do I send an emergency alert?",emergency
+"I need urgent help from the control center.",emergency
+"Activate the emergency communication system.",emergency
+"How can I request rescue assistance?",emergency
+"I have detected a critical problem.",emergency
+"Start the emergency return procedure.",emergency
+"I need to contact the rescue team.",emergency
+"An emergency situation has occurred.",emergency
+"How do I report a critical incident?",emergency

@@ -1,0 +1,36 @@
+:root{--mag:#c0268f;--cy:#35c5e8;--ink:#f3e9ff}
+*{box-sizing:border-box}html,body{height:100%}body{margin:0;background:#0b0016;color:var(--ink);font:16px/1.4 "Trebuchet MS","Segoe UI",Tahoma,sans-serif}
+.phone{position:relative;display:flex;flex-direction:column;width:min(100%,430px);height:100vh;height:100dvh;margin:auto;overflow:hidden;background:radial-gradient(ellipse at 75% 20%,#7a2bd0 0,#3b0b80 45%,#14002f 100%);padding:10px 12px 12px}
+.grid{position:absolute;left:-30%;right:-30%;bottom:-12%;height:45%;background:linear-gradient(rgba(224,64,251,.35) 1px,transparent 1px),linear-gradient(90deg,rgba(53,197,232,.28) 1px,transparent 1px);background-size:30px 30px;transform:perspective(420px) rotateX(58deg);-webkit-mask-image:linear-gradient(transparent,#000 45%);mask-image:linear-gradient(transparent,#000 45%);pointer-events:none}
+.phone>*:not(.grid){position:relative;flex-shrink:0}
+.top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.av{width:38px;height:38px;object-fit:contain;filter:drop-shadow(0 0 8px #b45cff)}
+.ttl{display:flex;flex-direction:column;line-height:1.1;flex:1;min-width:110px}.ttl b{letter-spacing:.06em;color:#ff4fc3}.ttl small{font-size:12px;color:#d7c4f3}
+.tools{display:flex;gap:4px;align-items:center;flex-wrap:wrap}
+.chip{font-size:12px;border:1px solid var(--cy);color:var(--cy);border-radius:99px;padding:1px 8px}.chip.off{border-color:#ffb74d;color:#ffb74d}
+.lg{background:none;border:1px solid #ffffff55;color:var(--ink);border-radius:8px;padding:3px 8px;font-size:12px;cursor:pointer}.lg.on{background:var(--mag);border-color:var(--mag)}
+.dm{background:none;border:0;opacity:.55;cursor:pointer;font-size:15px;padding:2px}
+#alerts div{margin-top:8px;padding:8px 12px;border-radius:10px;font-weight:700;font-size:14px;background:#b0003a;border:1px solid #ff6a8a}#alerts .warn{background:#8a5a00;border-color:#ffc14d}
+.faq{margin-top:8px}
+.faqbtn{width:100%;display:flex;justify-content:space-between;align-items:center;background:#1b0645cc;color:var(--ink);border:1.5px solid var(--mag);border-radius:14px;padding:9px 14px;font:inherit;font-size:14px;cursor:pointer;min-height:42px}
+.car{transition:transform .2s}.faqbtn[aria-expanded=true] .car{transform:rotate(180deg)}
+.faqlist{display:flex;flex-direction:column;gap:6px;margin-top:6px;max-height:38dvh;overflow:auto;background:#1b0645ee;border:1px solid #ffffff33;border-radius:14px;padding:8px}
+.faqlist[hidden]{display:none}
+.faqlist button{text-align:start;background:transparent;color:var(--ink);border:1px solid #ffffff33;border-radius:10px;padding:9px 12px;font:inherit;font-size:14px;cursor:pointer;min-height:40px}
+.faqlist button:hover,.faqlist button:focus-visible{background:var(--mag);border-color:var(--mag)}
+.msgs{flex:1 1 auto;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:10px;padding:12px 2px;scroll-behavior:smooth}
+.phone>.msgs{flex:1 1 0}
+.m{display:flex;flex:0 0 auto;flex-direction:column;max-width:75%;width:fit-content}
+.m.user{align-self:flex-end;align-items:flex-end}.m.bot{align-self:flex-start;align-items:flex-start}
+.b{padding:9px 14px;font-size:15px;border-radius:18px;word-wrap:break-word;overflow-wrap:anywhere;white-space:pre-wrap;box-shadow:0 2px 10px #0004}
+.m.user .b{background:var(--mag);color:#fff;border-end-end-radius:4px}
+.m.bot .b{background:var(--cy);color:#06202b;border-end-start-radius:4px}
+.t{font-size:11px;color:#cdb8ea;margin-top:3px;padding:0 4px}
+.dots span{display:inline-block;width:7px;height:7px;margin:0 2px;border-radius:50%;background:#06202b;opacity:.5;animation:bl 1s infinite}.dots span:nth-child(2){animation-delay:.2s}.dots span:nth-child(3){animation-delay:.4s}
+@keyframes bl{50%{opacity:1;transform:translateY(-3px)}}
+.stats{display:flex;gap:6px;justify-content:center;padding:4px 0 8px}.stats span{background:#1b0645cc;border:1px solid #ffffff33;border-radius:99px;padding:2px 10px;font-size:12px}
+.bar{display:flex;flex:0 0 auto;align-items:center;gap:8px;background:#17102aee;border:1px solid #ffffff44;border-radius:99px;padding:6px 6px 6px 16px}
+.bar input{flex:1;min-width:0;background:none;border:0;color:#fff;font:inherit;outline:0}
+.bar button{width:44px;height:44px;border-radius:50%;border:0;background:var(--mag);color:#fff;font-size:20px;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid #ffd54f}
+@media (min-width:480px){.phone{height:min(100vh,860px);height:min(100dvh,860px);margin-top:max(0px,calc((100dvh - 860px)/2));border-radius:26px}}
+@media (prefers-reduced-motion:reduce){.dots span{animation:none}.msgs{scroll-behavior:auto}}

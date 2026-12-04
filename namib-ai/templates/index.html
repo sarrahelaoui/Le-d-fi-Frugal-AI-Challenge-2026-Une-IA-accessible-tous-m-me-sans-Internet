@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Namib AI</title>
+<link rel="manifest" href="/static/manifest.json"><meta name="theme-color" content="#2a0a5e">
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<main class="phone">
+  <div class="grid" aria-hidden="true"></div>
+  <header class="top">
+    <img class="av" src="/static/images/robot.svg" alt="">
+    <div class="ttl"><b>NAMIB AI</b><small id="sub"></small></div>
+    <span class="tools"><span id="net" class="chip"></span>
+      <button class="lg" data-l="fr">FR</button><button class="lg" data-l="en">EN</button><button class="lg" data-l="ar">عربي</button>
+      <button id="dsnake" class="dm" type="button" aria-label="snake demo">🐍</button><button id="dstorm" class="dm" type="button" aria-label="storm demo">⛈</button></span>
+  </header>
+  <div id="alerts" role="alert"></div>
+  <section class="faq">
+    <button id="faqBtn" class="faqbtn" type="button" aria-expanded="false" aria-controls="faqList"><span id="faqT"></span><span class="car" aria-hidden="true">▾</span></button>
+    <div id="faqList" class="faqlist" role="list" hidden></div>
+  </section>
+  <div id="msgs" class="msgs" role="log" aria-live="polite"></div>
+  <div id="stats" class="stats"></div>
+  <form id="f" class="bar"><input id="q" autocomplete="off" aria-label="message"><button aria-label="send">↑</button></form>
+</main>
+<script src="/static/js/dashboard.js"></script><script src="/static/js/chatbot.js"></script><script src="/static/js/app.js"></script>
+</body></html>

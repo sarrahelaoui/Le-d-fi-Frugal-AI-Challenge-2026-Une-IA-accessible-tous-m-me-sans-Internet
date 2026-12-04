@@ -1,0 +1,124 @@
+{
+ "weather": {
+  "kw": "weather temperature hot heat wind storm sandstorm humidity forecast meteo météo chaleur vent orage température الطقس حرارة رياح عاصفة طقس الحر حر",
+  "en": "Now: {temp}°C, humidity {hum}%, wind {wind} km/h. Above 45°C, postpone the departure and stay in the shade.",
+  "fr": "Actuellement : {temp}°C, humidité {hum}%, vent {wind} km/h. Au-dessus de 45°C, reportez le départ et restez à l’ombre.",
+  "ar": "الآن: {temp}°م، الرطوبة {hum}%، الرياح {wind} كم/س. فوق 45°م أجّل الانطلاق وابقَ في الظل."
+ },
+ "hydration": {
+  "kw": "water drink hydration reserve bottle eau boire soif ماء شرب مياه الماء",
+  "en": "Water left: {water} L. Plan 4 L per day plus 1 L reserve: 4 days need 17 L.",
+  "fr": "Eau restante : {water} L. Prévoyez 4 L par jour plus 1 L de réserve : 4 jours = 17 L.",
+  "ar": "الماء المتبقي: {water} لتر. احسب 4 لترات يومياً مع لتر احتياطي: 4 أيام = 17 لتراً."
+ },
+ "equipment": {
+  "kw": "equipment radio gps kit camera tools backpack robot materiel matériel équipement trousse معدات راديو حقيبة",
+  "en": "Check radio, GPS, first-aid kit, beacon and robot. {todo} checklist item(s) still to verify.",
+  "fr": "Vérifiez radio, GPS, trousse de secours, balise et robot. {todo} point(s) de la check-list à vérifier.",
+  "ar": "تحقق من الراديو وGPS وحقيبة الإسعاف والجهاز والروبوت. بقي {todo} بند(بنود) في القائمة."
+ },
+ "checklist": {
+  "kw": "checklist ready prepare prepared departure remain tasks liste depart départ prêt قائمة جاهز انطلاق",
+  "en": "Departure checklist: {done}/{total} done. Finish it before leaving.",
+  "fr": "Check-list de départ : {done}/{total} faits. Terminez-la avant de partir.",
+  "ar": "قائمة الانطلاق: {done}/{total} منجزة. أكملها قبل المغادرة."
+ },
+ "snake_alert": {
+  "kw": "snake animal wildlife detected movement perimeter serpent animaux ثعبان حيوان رصد",
+  "en": "ALERT: CH2019 detected a snake near camp. Stay still, keep away, do not leave the camp.",
+  "fr": "ALERTE : CH2019 a détecté un serpent près du camp. Restez calme, éloignez-vous, ne sortez pas.",
+  "ar": "تنبيه: رصد CH2019 ثعباناً قرب المخيم. ابقَ هادئاً وابتعد ولا تغادر المخيم.",
+  "en_no": "No snake or animal detected. CH2019 patrol is active.",
+  "fr_no": "Aucun serpent ni animal détecté. La patrouille CH2019 est active.",
+  "ar_no": "لا ثعبان ولا حيوان مرصود. دورية CH2019 تعمل."
+ },
+ "battery": {
+  "kw": "battery charge charging energy solar power batterie énergie energie شحن بطارية طاقة البطارية",
+  "en": "Battery {battery}%, robot {robot}%. Radio and phone should be at 80% or more before leaving.",
+  "fr": "Batterie {battery}%, robot {robot}%. Radio et téléphone doivent être à 80% ou plus avant de sortir.",
+  "ar": "البطارية {battery}%، الروبوت {robot}%. يجب أن يكون الراديو والهاتف 80% أو أكثر قبل الخروج."
+ },
+ "communication": {
+  "kw": "contact base message satellite network communication signal control centre call اتصال رسالة قاعدة",
+  "en": "Radio link: {link}. Use radio or satellite phone to contact HQ and send your GPS position regularly.",
+  "fr": "Liaison radio : {link}. Utilisez la radio ou le téléphone satellite pour joindre le QG et envoyer votre position GPS.",
+  "ar": "رابط الراديو: {link}. استخدم الراديو أو الهاتف الفضائي للاتصال بالمقر وأرسل موقعك بانتظام."
+ },
+ "emergency": {
+  "kw": "emergency help rescue urgent critical urgence secours aide danger incident طوارئ نجدة مساعدة إنقاذ",
+  "en": "EMERGENCY: stay calm, trigger the distress beacon, call HQ, then press Return on QrX16 to reach camp or the helipad.",
+  "fr": "URGENCE : restez calme, déclenchez la balise, appelez le QG, puis appuyez sur Retour sur QrX16 pour rejoindre le camp ou l’hélisurface.",
+  "ar": "طوارئ: ابقَ هادئاً، شغّل جهاز الاستغاثة، اتصل بالمقر، ثم اضغط رجوع على QrX16 للوصول إلى المخيم أو المهبط."
+ },
+ "_talk": {
+  "how": {
+   "kw": [
+    "how are you",
+    "comment vas tu",
+    "comment vas",
+    "comment allez vous",
+    "ca va",
+    "كيف حالك",
+    "كيفك",
+    "شلونك",
+    "اشحالك",
+    "لاباس"
+   ],
+   "en": "I’m doing well, thank you! How can I help you in the desert today?",
+   "fr": "Je vais bien, merci ! Comment puis-je vous aider dans le désert aujourd’hui ?",
+   "ar": "أنا بخير، شكراً! كيف أساعدك في الصحراء اليوم؟"
+  },
+  "hello": {
+   "kw": [
+    "hello",
+    "hi",
+    "hey",
+    "bonjour",
+    "salut",
+    "bonsoir",
+    "salam",
+    "سلام",
+    "مرحبا",
+    "اهلا",
+    "السلام عليكم"
+   ],
+   "en": "Hello explorer! I’m Namib Assist. Ask me about weather, water, equipment or safety, or anything else.",
+   "fr": "Bonjour explorateur ! Je suis Namib Assist. Posez-moi vos questions sur la météo, l’eau, le matériel, la sécurité ou autre chose.",
+   "ar": "مرحباً أيها المستكشف! أنا ناميب أسيست. اسألني عن الطقس والماء والمعدات والسلامة أو أي شيء آخر."
+  },
+  "who": {
+   "kw": [
+    "who are you",
+    "qui es tu",
+    "qui etes vous",
+    "من انت",
+    "شكون انت"
+   ],
+   "en": "I’m Namib Assist, the digital assistant for the Namib desert mission. I work offline for core safety questions.",
+   "fr": "Je suis Namib Assist, l’assistant numérique de la mission Namib. Je fonctionne hors ligne pour les questions de sécurité essentielles.",
+   "ar": "أنا ناميب أسيست، المساعد الرقمي لمهمة صحراء ناميب. أعمل بدون إنترنت لأسئلة السلامة الأساسية."
+  },
+  "thanks": {
+   "kw": [
+    "thanks",
+    "thank you",
+    "merci",
+    "شكرا"
+   ],
+   "en": "You’re welcome. Stay safe out there!",
+   "fr": "Avec plaisir. Restez prudent !",
+   "ar": "عفواً. كن حذراً!"
+  },
+  "bye": {
+   "kw": [
+    "bye",
+    "goodbye",
+    "au revoir",
+    "مع السلامة"
+   ],
+   "en": "Goodbye, stay hydrated!",
+   "fr": "Au revoir, pensez à bien vous hydrater !",
+   "ar": "مع السلامة، اشرب الماء بانتظام!"
+  }
+ }
+}
